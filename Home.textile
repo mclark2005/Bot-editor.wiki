@@ -1,0 +1,6 @@
+Welcome to the bot Hope you liked my bot it can now answer multiple questions
+New Updates
+* Added in jokes to hear them say (tell me a joke)
+* Removed name requests
+* To here the rules ask the bot what are the rules
+* Working on design
